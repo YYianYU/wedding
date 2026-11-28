@@ -406,6 +406,84 @@ html[lang="zh-Hans"] .footer-names {
   font-weight: 600;
 }
 
+.ceremony-block {
+  margin-top: 2.75rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.ceremony-sub {
+  margin: 0 0 1.25rem;
+  text-align: center;
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-size: 1.15rem;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.party-list {
+  display: grid;
+  gap: 1.15rem;
+  margin: 0;
+}
+
+.party-list dt {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.party-list dd {
+  margin: 0.15rem 0 0;
+}
+
+.party-name {
+  display: block;
+}
+
+.event-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.event-list li {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  column-gap: 0.85rem;
+  align-items: baseline;
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.event-list li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.event-list li.follow-on {
+  padding-top: 0.2rem;
+  padding-bottom: 0.2rem;
+  border-top: 0;
+}
+
+.event-time {
+  font-size: 0.92rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.event-title {
+  font-size: 1.05rem;
+}
+
+html[lang="zh-Hans"] .ceremony-sub,
+html[lang="zh-Hans"] .party-list dt,
+html[lang="zh-Hans"] .event-time {
+  font-family: "Noto Serif SC", "Songti SC", "Libre Baskerville", serif;
+}
+
 .toc-layout {
   width: min(46rem, calc(100% - 3rem));
   margin: 0 auto;

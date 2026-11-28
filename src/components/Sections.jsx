@@ -4,6 +4,8 @@ import { useI18n } from "../i18n.jsx";
 export function Introduction() {
   const { lang, t } = useI18n();
   const zh = lang === "zh";
+  const party = wedding.weddingParty ?? [];
+  const schedule = wedding.orderOfEvents ?? [];
 
   return (
     <section className="section" id="intro">
@@ -50,6 +52,43 @@ export function Introduction() {
             {t.openMap}
           </a>
         </p>
+
+        {party.length > 0 ? (
+          <div className="ceremony-block reveal">
+            <h2 className="ceremony-sub">{t.weddingPartyTitle}</h2>
+            <dl className="party-list">
+              {party.map((member) => (
+                <div key={member.role}>
+                  <dt>{zh ? member.roleZh : member.role}</dt>
+                  <dd>
+                    {(zh ? member.namesZh : member.names).map((name) => (
+                      <span className="party-name" key={name}>
+                        {name}
+                      </span>
+                    ))}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        ) : null}
+
+        {schedule.length > 0 ? (
+          <div className="ceremony-block reveal">
+            <h2 className="ceremony-sub">{t.orderOfEventsTitle}</h2>
+            <ol className="event-list">
+              {schedule.map((item) => {
+                const time = zh ? item.timeZh : item.time;
+                return (
+                  <li key={item.title} className={time ? "has-time" : "follow-on"}>
+                    <span className="event-time">{time || ""}</span>
+                    <span className="event-title">{zh ? item.titleZh : item.title}</span>
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
+        ) : null}
       </div>
     </section>
   );
