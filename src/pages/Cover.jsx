@@ -12,10 +12,10 @@ export function Cover() {
       <SiteNav />
       <figure className="cover-photo">
         <img
-          src={publicUrl("/story/sustech-walk-cover.jpg?v=3")}
+          src={publicUrl("/story/sustech-walk-cover.jpg?v=4")}
           width={3240}
           height={2160}
-          alt={zh ? "仲鑫和易安在南科大手牵手散步" : "Zhongxin and Yian Yu walking hand in hand at SUSTech"}
+          alt={zh ? "仲鑫和易安在南科大手牵手散步" : "Zhongxin and Yian walking hand in hand at SUSTech"}
         />
       </figure>
       <div className="cover-copy">
