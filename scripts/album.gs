@@ -6,7 +6,8 @@
  * Who has access: Anyone
  * Then copy the /exec URL into albumEndpoint in src/content.js.
  */
-var FOLDER_ID = "1TPN_bs-xBF_9WHZAvMslbYOh4XwdlKyJ";
+var FOLDER_ID = "1SvVgdpAA8-9MInod7dwYl1k6XwkGdLgIGKiecCgx4bGqKzkj12tFgzygNBJ23Whj3zN9SaKJ";
+var OLD_FOLDER_ID = "1TPN_bs-xBF_9WHZAvMslbYOh4XwdlKyJ";
 
 function doGet() {
   try {
@@ -14,6 +15,31 @@ function doGet() {
   } catch (error) {
     return json({ ok: false, error: String(error) });
   }
+}
+
+/** One-time helper: move (or copy) photos from the old album folder into FOLDER_ID. */
+function migrateOldPhotos() {
+  var dest = DriveApp.getFolderById(FOLDER_ID);
+  var src = DriveApp.getFolderById(OLD_FOLDER_ID);
+  var files = src.getFiles();
+  var moved = 0;
+  var copied = 0;
+  while (files.hasNext()) {
+    var file = files.next();
+    var mime = file.getMimeType() || "";
+    if (mime.indexOf("image/") !== 0) continue;
+    try {
+      file.moveTo(dest);
+      moved++;
+    } catch (error) {
+      var copy = file.makeCopy(file.getName(), dest);
+      var description = file.getDescription();
+      if (description) copy.setDescription(description);
+      copy.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW);
+      copied++;
+    }
+  }
+  Logger.log("moved=" + moved + " copied=" + copied);
 }
 
 function doPost(e) {

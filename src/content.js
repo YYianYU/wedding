@@ -37,7 +37,7 @@ export const wedding = {
     { name: "Zhongxin", nameZh: "仲鑫", address: "czxyian@gmail.com" },
   ],
   wishesEndpoint: "https://script.google.com/macros/s/AKfycbzsM0RJ1QrOrwQW045n1pCvfo6YFwzHEwpGtdlASmTc2cyWWVy-Mg_zaZe7jFqvgk0t1Q/exec",
-  albumUrl: "https://drive.google.com/drive/folders/1TPN_bs-xBF_9WHZAvMslbYOh4XwdlKyJ",
+  albumUrl: "https://drive.google.com/drive/folders/1SvVgdpAA8-9MInod7dwYl1k6XwkGdLgIGKiecCgx4bGqKzkj12tFgzygNBJ23Whj3zN9SaKJ",
   albumEndpoint: "https://script.google.com/macros/s/AKfycbwJ_ufIpb2fnX-KcP4_TTHl8l8JLK_24Zvp0jQtANPmvPY4NymxUWMAcxjY5NBau79o0w/exec",
   giftParagraphs: [
     "If you would like to express your love and support through a gift, we would be truly grateful. For your convenience, you may use Venmo or Zelle below.",

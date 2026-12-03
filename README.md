@@ -18,7 +18,7 @@
 | 用途 | 链接 |
 | --- | --- |
 | 留言文件夹 | https://drive.google.com/drive/folders/1Lpv9Yhi3nHY5k8YoH9HBSD3X_5SBoQkH |
-| 相册文件夹 | https://drive.google.com/drive/folders/1TPN_bs-xBF_9WHZAvMslbYOh4XwdlKyJ |
+| 相册文件夹 | https://drive.google.com/drive/folders/1SvVgdpAA8-9MInod7dwYl1k6XwkGdLgIGKiecCgx4bGqKzkj12tFgzygNBJ23Whj3zN9SaKJ |
 | 留言 Apps Script | https://script.google.com/home/projects/1A7ywKiT914YCB2_IoT9XKte1yRv7fMlln0RWZT2uaXujvdXG4W-n-8lD/edit |
 
 留言接口（网站已配置，一般不用改）：
